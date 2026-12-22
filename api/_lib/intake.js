@@ -89,8 +89,9 @@ export const GUTTER_AUTOREPLY = "Hey {name}, it's Eric with Kaim Contracting, th
 export const isGutterService = s => /^gutter/i.test(String(s || '').trim());
 const FALLBACK_AUTOREPLY = "Hey {name}, it's Eric with Kaim Contracting, thanks for reaching out about {service}! What day works best for me to come by for a free in person estimate?";
 
+// < and > go too: this text is drawn inside HTML in the CRM and in emails, and nothing typed here needs them
 export const sanitize = (s, max = 200) =>
-  String(s || '').replace(/[\u0000-\u001F\u007F]/g, '').trim().slice(0, max);
+  String(s || '').replace(/[\u0000-\u001F\u007F<>]/g, '').trim().slice(0, max);
 
 function brandedHtml(body) {
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;background:#f4f4f4;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
