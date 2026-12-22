@@ -4,13 +4,12 @@
   <url>
     <loc>https://kaimcontracting.com/</loc>
     <image:image>
-      <image:loc>https://kaimcontracting.com/images/hero-firepit.webp</image:loc>
-      <image:caption>Outdoor fire pit and patio installation by Kaim Contracting in Methuen, MA</image:caption>
-      <image:title>Kaim Contracting outdoor living</image:title>
+      <image:loc>https://kaimcontracting.com/images/ps-hero-after.webp</image:loc>
+      <image:caption>A paver patio after a deep clean, new joint sand and sealer</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://kaimcontracting.com/images/about-landscape.jpg</image:loc>
-      <image:caption>Professional landscaping work in Greater Boston and Southern NH</image:caption>
+      <image:loc>https://kaimcontracting.com/images/ba-siding-after.webp</image:loc>
+      <image:caption>Clean vinyl siding after a Kaim Contracting soft wash</image:caption>
     </image:image>
   </url>
 <url>
@@ -37,6 +36,33 @@
       <image:loc>https://kaimcontracting.com/images/ba-siding-before.webp</image:loc>
       <image:caption>Vinyl siding with mold and algae before a fall soft wash in the Merrimack Valley</image:caption>
       <image:title>House siding before soft washing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kaimcontracting.com/projects</loc>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/k/pavers-before-900.webp</image:loc>
+      <image:caption>Paver patio with moss and weeds in the joints before cleaning</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/k/pavers-after-900.webp</image:loc>
+      <image:caption>The same paver patio after a deep clean, new joint sand and sealer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/ba-siding-before.webp</image:loc>
+      <image:caption>Shaded vinyl siding with green growth before a soft wash</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/ba-siding-after.webp</image:loc>
+      <image:caption>Clean vinyl siding after a Kaim Contracting soft wash</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/ba-pool-before.webp</image:loc>
+      <image:caption>Concrete pool deck dark with algae before cleaning</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kaimcontracting.com/images/ba-pool-after.webp</image:loc>
+      <image:caption>The same pool deck after cleaning</image:caption>
     </image:image>
   </url>
 </urlset>

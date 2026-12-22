@@ -100,6 +100,12 @@
   });
   street.addEventListener('blur', function () { setTimeout(function () { sug.style.display = 'none'; }, 200); });
 
+  // Typed into the "price my gutters" box on another page: carried over, suggestions open on focus.
+  try {
+    var carried = sessionStorage.getItem('kc_gp_street'); sessionStorage.removeItem('kc_gp_street');
+    if (carried && !street.value) { street.value = carried; street.focus({ preventScroll: true }); street.dispatchEvent(new Event('input', { bubbles: true })); }
+  } catch (_) { }
+
   $('gpAddrForm').addEventListener('submit', function (e) {
     e.preventDefault();
     var st = street.value.trim(), tn = town.value.trim(), zp = zip.value.trim(), unit = $('gpUnit').value.trim(), bad = null;
@@ -142,6 +148,8 @@
     brBtn.classList.toggle('on', on); brBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
     if (on) ev('instant_quote_brightening');
   });
+  // Already on the visitor's list from another page (js/site.js): ticked for them.
+  if (window.KCPicks && KCPicks.get().indexOf('gutter') > -1) { brBtn.classList.add('on'); brBtn.setAttribute('aria-pressed', 'true'); }
 
   // Gutter guards (2026-11-28): asked on every quote. The price is the same
   // either way; the answer rides along on the lead so Eric knows beforehand.
@@ -297,7 +305,7 @@
         }
         bar(100, 'Sent');
         return wait(600).then(function () {
-          done('Got it, ' + S.lead.first + '!', 'I will take a look at your house myself and text you a price, usually within the hour.');
+          done('Got it, ' + S.lead.first + '!', 'I will take a look at your house myself and text you a price.');
         });
       });
   }
