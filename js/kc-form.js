@@ -102,8 +102,8 @@
   // Gutter brightening: the same photos and the same words on both sides of
   // the split test, so the only difference between them is the instant price.
   var BRIGHT_PITCH = '<div class="kcf-ba">'
-    + '<figure><img src="/images/ba-gutter-before.webp" alt="Gutter covered in dark streaks before brightening" loading="lazy" width="1018" height="704"><figcaption>Before</figcaption></figure>'
-    + '<figure><img src="/images/ba-gutter-after.webp" alt="The same gutter bright white after brightening" loading="lazy" width="1018" height="704"><figcaption>After</figcaption></figure></div>'
+    + '<figure><img src="/images/ba-gutter-before.webp" alt="Drawing of a gutter covered in dark streaks" loading="lazy" width="1018" height="704"><figcaption>Before</figcaption></figure>'
+    + '<figure><img src="/images/ba-gutter-after.webp" alt="Drawing of the same gutter bright white" loading="lazy" width="1018" height="704"><figcaption>After</figcaption></figure></div>'
     + '<div class="kcf-pitch">Those black streaks are <b>years of asphalt shingle runoff</b>. A specialized cleaner takes the staining off your gutters and brings them back to their former white glory.</div>';
   function addonBtn(key, title, sub, right) {
     return '<button type="button" class="kcf-addon" data-kcf="' + key + '" aria-pressed="false"><span class="bx">' + CHECK_SVG + '</span><span class="nm">' + title + (sub ? '<small>' + sub + '</small>' : '') + '</span>' + (right ? '<span class="pr">' + right + '</span>' : '') + '</button>';
