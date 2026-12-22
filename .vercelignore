@@ -1,0 +1,6 @@
+# Internal files: kept in the repository, never uploaded to the public website.
+/CLAUDE.md
+/WEBSITE_UI_UX_AUDIT.md
+/docs
+/test
+/.gitignore
